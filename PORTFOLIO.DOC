@@ -81,6 +81,6 @@ hakathons. I want to learn and grow with experiences.
     <p>© 2026 Abhinav Kashyap. All Rights Reserved.</p>
     <p>Made with HTML</p>
 </footer>
-
+<script src="script.js" defer></script>
 </body>
 </html>
