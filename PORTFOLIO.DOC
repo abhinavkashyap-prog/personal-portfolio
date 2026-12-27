@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first-Portfolio </title>
+</head>
+<body>
+
+<header>
+    <h1>Abhinav kashyap</h1>
+    <p>Computer Science Student | Future Software Engineer </p>
+  <nav>
+    <a href="#home"> Home</a>
+     <a href="#about"> About </a>
+      <a href="#skils"> Skills</a>
+       <a href="#projects"> Projects</a>
+        <a href="#contact"> Contact</a>
+        
+  </nav>
+
+   <section id="home">
+        <h2>Welcome to My Portfolio</h2>
+        <p>This is my personal portfolio website.</p>
+    </section>
+    <section id="about">
+    <h2>About Me</h2>
+    <p>
+    I am Abhinav Kashyap from Muzaffarpur, Bihar . I am a tech enthusiast person who interest to learn about different
+programming and other soft skills. I am pretty good at problem fiinding and root cause tracing. A member of rotaract
+club of Parul University. A part of my these skills are from my grand father who was a junior engineer in Bihar govt. I
+have learn C programming and web designing (Html +CSS). I have participated in several events, quizes as well as
+hakathons. I want to learn and grow with experiences.
+   </p>
+     </section>
+     <section id="skills">
+        <h2>Skills</h2>
+        <p>
+            <ul>
+        <li>C Programming</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+    </ul>
+        </p>
+     </section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div>
+        <h3>Project 1: Personal Portfolio</h3>
+        <p>A website to showcase my skills and projects.</p>
+        <a href="#">View Project</a>
+    </div>
+
+    <div>
+        <h3>Project 2: MediSlot</h3>
+        <p>A hospital appointment and queue management system.</p>
+        <a href="#">View Project</a>
+    </div>
+
+    <div>
+        <h3>Project 3: Club Hub</h3>
+        <p>A platform to explore college clubs and events.</p>
+        <a href="#">View Project</a>
+    </div>
+
+</section>
+
+
+<img src="images/profile.jpeg"
+     alt="Profile photo of Abhinav"
+     width="150">
+
+</header>
+
+<footer>
+    <p>© 2026 Abhinav Kashyap. All Rights Reserved.</p>
+    <p>Made with HTML</p>
+</footer>
+
+</body>
+</html>
